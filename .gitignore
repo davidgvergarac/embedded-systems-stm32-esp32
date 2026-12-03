@@ -1,0 +1,22 @@
+secrets.h
+Objects/
+Listings/
+DebugConfig/
+RTE/
+Project Backups/
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.bin
+*.elf
+*.map
+*.lnp
+*.dep
+*.iex
+*.uvguix*
+*.pdsbak
+.vscode/
+Thumbs.db
+.DS_Store
